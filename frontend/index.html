@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>WebRTC Mesh Auto Call</title>
+  <style>
+    body { font-family: Arial; }
+    video { width: 240px; margin: 6px; border: 2px solid black; }
+    #remoteVideos { display: flex; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+
+<h2>WebRTC Mesh Auto Call</h2>
+<p>My ID: <span id="myId">connecting...</span></p>
+
+<h3>Local Video</h3>
+<video id="localVideo" autoplay muted playsinline></video>
+
+<h3>Remote Videos</h3>
+<div id="remoteVideos"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
